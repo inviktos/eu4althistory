@@ -1,0 +1,374 @@
+	religious_schools = {
+		cheng_zhu_school = {
+			potential_invite_scholar = {
+				OR = {
+					religion = taoism
+					religion = confucianism
+				}
+				has_country_flag = embraced_neo_confucianism_flag
+			}
+			can_invite_scholar = { eastern_invite_scholar_trigger = { school = cheng_zhu } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = cheng_zhu } }
+			invite_scholar_modifier_display = cheng_zhu_scholar_modifier
+			picture = "GFX_icon_confucianism_school_cheng_zhu"
+
+			###BONUS###
+			reform_progress_growth = 0.2
+		}
+
+		lu_wang_school = {
+			potential_invite_scholar = {
+				OR = {
+					religion = taoism
+					religion = confucianism
+				}
+				has_country_flag = embraced_neo_confucianism_flag
+			}
+			can_invite_scholar = { eastern_invite_scholar_trigger = { school = lu_wang } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = lu_wang } }
+			invite_scholar_modifier_display = lu_wang_scholar_modifier
+			picture = "GFX_icon_confucianism_school_lu_wang"
+
+			###BONUS###
+			idea_cost = -0.075
+		}
+
+		toegye_school = {
+			potential_invite_scholar = {
+				OR = {
+					religion = taoism
+					religion = confucianism
+				}
+				OR = {
+					culture_group = korean_g
+					has_country_flag = invited_korean_scholars_flag
+				}
+			}
+			can_invite_scholar = { eastern_invite_scholar_trigger = { school = toegye } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = toegye } }
+			invite_scholar_modifier_display = toegye_scholar_modifier
+			picture = "GFX_icon_confucianism_school_toegye"
+
+			###BONUS###
+			development_cost_in_primary_culture = -0.15
+		}
+
+	        hanxue_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = hanxue } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = hanxue } }
+	            invite_scholar_modifier_display = hanxue_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_hanxue"
+	
+	            ###BONUS###
+	            adm_tech_cost_modifier = -0.1
+	        }
+	
+	        legalism_school = {
+	            potential_invite_scholar = {
+	                OR = {
+	                    religion = taoism
+	                    religion = confucianism
+	                }
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = legalism } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = legalism } }
+	            invite_scholar_modifier_display = legalism_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_legalism"
+	
+	            ###BONUS###
+	            core_creation = -0.1
+	        }
+	
+	        lixue_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = lixue } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = lixue } }
+	            invite_scholar_modifier_display = lixue_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_lixue"
+	
+	            ###BONUS###
+	            stability_cost_modifier = -0.1
+	        }
+	
+	        jingshixue_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = jingshixue } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = jingshixue } }
+	            invite_scholar_modifier_display = jingshixue_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_jingshixue"
+	
+	            ###BONUS###
+	            governing_capacity_modifier = 0.1
+	        }
+	
+	        yongjia_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = yongjia } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = yongjia } }
+	            invite_scholar_modifier_display = yongjia_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_yongjia"
+	
+	            ###BONUS###
+	            production_efficiency = 0.1
+	        }
+	
+	        min_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = min } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = min } }
+	            invite_scholar_modifier_display = min_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_min"
+	
+	            ###BONUS###
+	            build_cost = -0.1
+	        }
+	
+	        lingnan_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = lingnan } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = lingnan } }
+	            invite_scholar_modifier_display = lingnan_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_lingnan"
+	
+	            ###BONUS###
+	            tolerance_heretic = 2
+	        }
+	
+	        yunnan_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = yunnan } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = yunnan } }
+	            invite_scholar_modifier_display = yunnan_scholar_modifier
+	            picture = "GFX_icon_confucianism_school_yunnan"
+	
+	            ###BONUS###
+	            local_autonomy = -0.05
+	        }
+
+        	zhengyi_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = zhengyi } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = zhengyi } }
+	            invite_scholar_modifier_display = zhengyi_scholar_modifier
+	            picture = "GFX_icon_taoism_school_zhengyi"
+	
+	            ###BONUS###
+	            tolerance_own = 2
+	        }
+	
+	        quanzhen_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = quanzhen } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = quanzhen } }
+	            invite_scholar_modifier_display = quanzhen_scholar_modifier
+	            picture = "GFX_icon_taoism_school_quanzhen"
+	
+	            ###BONUS###
+	            religious_unity = 0.2
+	        }
+	
+	        waidan_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = waidan } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = waidan } }
+	            invite_scholar_modifier_display = waidan_scholar_modifier
+	            picture = "GFX_icon_taoism_school_waidan"
+	
+	            ###BONUS###
+	            monarch_lifespan = 0.2
+	        }
+	
+	        lingbao_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = lingbao } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = lingbao } }
+	            invite_scholar_modifier_display = lingbao_scholar_modifier
+	            picture = "GFX_icon_taoism_school_lingbao"
+	
+	            ###BONUS###
+	            legitimacy = 1
+	        }
+	
+	        tianshi_school = {
+	            potential_invite_scholar = {
+	                	OR = {
+	                    		religion = taoism
+	                    		religion = confucianism
+	                	}
+	            }
+	            can_invite_scholar = { eastern_invite_scholar_trigger = { school = tianshi } }
+	            on_invite_scholar = { eastern_on_invite_scholar_effect = { school = tianshi } }
+	            invite_scholar_modifier_display = tianshi_scholar_modifier
+	            picture = "GFX_icon_taoism_school_tianshi"
+	
+	            ###BONUS###
+	            morale_damage_received = -0.1
+	        }
+	
+		###BUDDHIST SCHOOLS###
+
+	        mahavihara_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_neutral_karma_trigger = { school = mahavihara } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = mahavihara } }
+			invite_scholar_modifier_display = mahavihara_scholar_modifier
+			picture = "GFX_icon_buddhism_school_mahavihara"
+	
+			###BONUS###
+			global_missionary_strength = 0.02
+		}
+	
+	        abhidhamma_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_positive_karma_trigger = { school = abhidhamma } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = abhidhamma } }
+			invite_scholar_modifier_display = abhidhamma_scholar_modifier
+			picture = "GFX_icon_buddhism_school_abhidhamma"
+	
+			###BONUS###
+			defensiveness = 0.1
+		}
+	
+	        tiantai_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_positive_karma_trigger = { school = tiantai } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = tiantai } }
+			invite_scholar_modifier_display = tiantai_scholar_modifier
+			picture = "GFX_icon_buddhism_school_tiantai"
+	
+			###BONUS###
+			advisor_cost = -0.1
+		}
+	
+	        yogacara_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_neutral_karma_trigger = { school = yogacara } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = yogacara } }
+			invite_scholar_modifier_display = yogacara_scholar_modifier
+			picture = "GFX_icon_buddhism_school_yogacara"
+	
+			###BONUS###
+			spy_defence = 0.1
+		}
+	
+	        chan_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_negative_karma_trigger = { school = chan } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = chan } }
+			invite_scholar_modifier_display = chan_scholar_modifier
+			picture = "GFX_icon_buddhism_school_chan"
+	
+			###BONUS###
+			global_unrest = -1
+		}
+	
+	        nyingma_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_neutral_karma_trigger = { school = nyingma } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = nyingma } }
+			invite_scholar_modifier_display = nyingma_scholar_modifier
+			picture = "GFX_icon_buddhism_school_nyingma"
+	
+			###BONUS###
+			warscore_cost_vs_other_religion = -0.1
+		}
+	
+	        kagyu_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_positive_karma_trigger = { school = kagyu } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = kagyu } }
+			invite_scholar_modifier_display = kagyu_scholar_modifier
+			picture = "GFX_icon_buddhism_school_kagyu"
+	
+			###BONUS###
+			army_tradition = 0.25
+		}
+	
+	        gelug_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_positive_karma_trigger = { school = gelug } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = gelug } }
+			invite_scholar_modifier_display = gelug_scholar_modifier
+			picture = "GFX_icon_buddhism_school_gelug"
+	
+			###BONUS###
+			tolerance_of_heretics_capacity = 1
+		}
+	
+	        dzogchen_school = {
+	
+			potential_invite_scholar = { religion_group = eastern }
+			can_invite_scholar = { buddhist_negative_karma_trigger = { school = dzogchen } }
+			on_invite_scholar = { eastern_on_invite_scholar_effect = { school = dzogchen } }
+			invite_scholar_modifier_display = dzogchen_scholar_modifier
+			picture = "GFX_icon_buddhism_school_dzogchen"
+	
+			###BONUS###
+			global_institution_spread = 0.1
+		}
+
+	}
